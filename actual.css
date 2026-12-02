@@ -3,9 +3,9 @@
    Folke Lemaitre (https://github.com/folke/tokyonight.nvim, Apache License 2.0):
    lua/tokyonight/colors/storm.lua and night.lua.
    Mapping from palette name to Actual: page = bg, cards and tables = bg_highlight,
-   sidebar and inputs = bg_dark, main colour = blue, accent = magenta,
-   dividers = fg_gutter. The --tn-* variables hold the palette; every
-   --color-* variable points to one of them. */
+   sidebar and inputs = bg_dark, main colour (Actual's accent) = blue,
+   second accent = magenta, dividers = fg_gutter. The --tn-* variables hold
+   the palette; every --color-* variable points to one of them. */
 
 :root {
   /* Backgrounds, darkest to lightest */
@@ -43,6 +43,8 @@
   --tn-fg-hover: rgba(192, 202, 245, 0.14);
   --tn-shadow: rgba(0, 0, 0, 0.5);
   --tn-overlay: rgba(22, 22, 30, 0.6);
+
+  --color-accent: var(--tn-blue);
 
   --color-pageBackground: var(--tn-bg);
   --color-pageBackgroundTopLeft: var(--tn-bg);
@@ -199,6 +201,7 @@
   --color-calendarItemText: var(--tn-fg);
   --color-calendarItemBackground: var(--tn-bg);
   --color-calendarSelectedBackground: var(--tn-blue7);
+  --color-calendarSelectedText: var(--tn-fg);
   --color-calendarCellBackground: var(--tn-bg);
   --color-datePickerRangeBackground: var(--tn-blue7);
 
